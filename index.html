@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasnain Assistant - Science & Islamic Knowledge</title>
+    <meta name="description" content="An advanced AI assistant specialized in Science and Islamic Knowledge. Designed by Hasnain Shaikh.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <div class="app-container">
+        <!-- Header -->
+        <header>
+            <div class="logo-area">
+                <div class="icon-wrapper">
+                    <i data-lucide="sparkles"></i>
+                </div>
+                <div class="title-text">
+                    <h1>Hasnain Assistant</h1>
+                    <span>Science & Islamic Knowledge</span>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button id="clear-chat" title="Clear Conversation">
+                    <i data-lucide="trash-2"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Chat Display -->
+        <main id="chat-display">
+            <div class="welcome-message">
+                <div class="bot-avatar"></div>
+                <div class="message-content">
+                    <h2>Assalamu Alaikum! I am Hasnain Assistant.</h2>
+                    <p>I am your smart educational companion for exploring the wonders of Science and the wisdom of Islamic Knowledge. How can I help you today?</p>
+                    <div class="suggestion-chips">
+                        <button class="chip">Tell me about Astronomy</button>
+                        <button class="chip">Importance of Dua</button>
+                        <button class="chip">Explain Photosynthesis</button>
+                        <button class="chip">Life of Prophet Muhammad (PBUH)</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Input Area -->
+        <footer>
+            <div class="input-wrapper">
+                <textarea id="user-input" placeholder="Ask me anything about Science or Islam..." rows="1"></textarea>
+                <button id="send-btn">
+                    <i data-lucide="send"></i>
+                </button>
+            </div>
+            <p class="footer-note">Designed by Hasnain Shaikh</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
